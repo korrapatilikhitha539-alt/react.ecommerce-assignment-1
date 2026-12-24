@@ -4,6 +4,7 @@ const products = [
     name: "iPhone 15",
     price: 59999,
     category: "Mobiles",
+    description: "A powerful smartphone with amazing camera and long battery life.",
     image: "https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=500"
   },
   {
@@ -11,6 +12,7 @@ const products = [
     name: "Samsung Galaxy S24",
     price: 74999,
     category: "Mobiles",
+    description:" Samsung flagship phone with AI features and best display.",
     image: "https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=500"
   },
   {
@@ -18,6 +20,7 @@ const products = [
     name: "Headphones",
     price: 8999,
     category: "Accessories",
+    description: "High quality wireless headphones with deep bass and noise cancellation.",
     image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=500"
   },
   {
@@ -25,6 +28,7 @@ const products = [
     name: "Laptop",
     price: 89999,
     category: "Laptops",
+    description:" Lightweight laptop with fast performance for work and study.",
     image: "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=500"
   },
   {
@@ -32,6 +36,7 @@ const products = [
     name: "Smart Watch",
     price: 12999,
     category: "Accessories",
+    description:"Track your fitness, heart rate and notifications easily.",
     image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=500"
   }
 ];

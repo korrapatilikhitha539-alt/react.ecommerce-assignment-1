@@ -1,32 +1,29 @@
-import { useState } from 'react';
-import Navbar from './components/Navbar';
-import ProductCard from './components/ProductCard';
-import products from './data/products';
-import './App.css';
+import { useState } from "react";
+import { Routes, Route } from "react-router-dom";
+import Navbar from "./components/Navbar";
+import Products from "./pages/Products";
+import ProductDetails from "./pages/ProductDetails";
+import Login from "./pages/Login";
+import Register from "./pages/Register";
+import "./App.css";
 
 function App() {
   const [cartCount, setCartCount] = useState(0);
-
-  const handleAddToCart = () => {
-    setCartCount(cartCount + 1);
+  const handleAddToCart = (qty = 1) => {
+    setCartCount(cartCount + qty);
   };
 
   return (
     <div>
       <Navbar cartCount={cartCount} />
-      <h1 style={{ textAlign: 'center' }}>Products</h1>
-      <div style={{ display: 'flex', flexWrap: 'wrap', gap: '20px', justifyContent: 'center', padding: '20px' }}>
-        {products.map((product) => (
-          <ProductCard
-            key={product.id}
-            name={product.name}
-            price={product.price}
-            category={product.category}
-            image={product.image}
-            onAddToCart={handleAddToCart}
-          />
-        ))}
-      </div>
+      <Routes>
+        <Route path="/" element={<Products onAddToCart={handleAddToCart} />} />
+        <Route path="/products" element={<Products onAddToCart={handleAddToCart} />} />
+        <Route path="/products/:id" element={<ProductDetails onAddToCart={handleAddToCart} />} />
+        <Route path="/cart" element={<h2 style={{ textAlign: "center" }}>Shopping Cart</h2>} />
+        <Route path="/login" element={<Login />} />
+        <Route path="/register" element={<Register />} />
+      </Routes>
     </div>
   );
 }
